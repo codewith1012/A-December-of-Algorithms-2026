@@ -33,7 +33,7 @@ for i in range(n):
         j+=1
     
     if points[i] in seen:
-            pairs+=seen[points[i]]
+        pairs+=seen[points[i]]
     
 print(pairs)
 
